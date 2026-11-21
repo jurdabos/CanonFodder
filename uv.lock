@@ -43,7 +43,7 @@ overrides = [
 [[package]]
 name = "acidbase"
 version = "0.2.0"
-source = { git = "https://github.com/jurdabos/acidbase#db31735b5979e1920b9220cb82ff190b057edc98" }
+source = { git = "https://github.com/jurdabos/acidbase#feda4360a59680400bbb67937008288e7cfbfac7" }
 dependencies = [
     { name = "click" },
     { name = "keyring" },

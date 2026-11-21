@@ -17,12 +17,14 @@ import click
 from dotenv import load_dotenv
 
 try:
+    from acidbase.clean import clean_command
     from acidbase.cli_utils import group
     from acidbase.push import push_command
     from acidbase.versioning import bump_command
 except ImportError:  # to keep the CLI usable when acidbase is absent
     group = click.group  # plain click help formatting as the fallback
     bump_command = None
+    clean_command = None
     push_command = None
 
 load_dotenv()
@@ -1664,6 +1666,11 @@ if bump_command is not None:
     cli.add_command(bump_command)
 else:
     log.debug("acidbase not installed — `c9r bump` is unavailable.")
+
+if clean_command is not None:
+    cli.add_command(clean_command)
+else:
+    log.debug("acidbase not installed — `c9r clean` is unavailable.")
 
 if push_command is not None:
     # Attaching the shared acidbase commit-and-push workflow as `c9r push`.
