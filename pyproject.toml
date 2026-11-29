@@ -173,7 +173,7 @@ override-dependencies = [
 ]
 
 [tool.uv.sources]
-acidbase = { git = "https://github.com/jurdabos/acidbase", tag = "v0.3.0" }
+acidbase = { git = "https://github.com/jurdabos/acidbase", tag = "v0.3.2" }
 torch = [{ index = "pytorch-cpu", group = "cpu" }]
 
 [[tool.uv.index]]
