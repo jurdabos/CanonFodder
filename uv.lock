@@ -51,8 +51,8 @@ wheels = [
 
 [[package]]
 name = "acidbase"
-version = "0.3.2"
-source = { git = "https://github.com/jurdabos/acidbase?tag=v0.3.2#7a5ce87d2bb14972e09db32e35b32a4d23b56630" }
+version = "0.3.3"
+source = { git = "https://github.com/jurdabos/acidbase?tag=v0.3.3#29c86c7e7ab4b202c16a5109120d71b062de2077" }
 dependencies = [
     { name = "click" },
     { name = "keyring" },
@@ -704,7 +704,7 @@ provides-extras = ["prefect", "dev", "all"]
 [package.metadata.requires-dev]
 cpu = [{ name = "torch", specifier = ">=2.13.0", index = "https://download.pytorch.org/whl/cpu", conflict = { package = "c9r", group = "cpu" } }]
 dev = [
-    { name = "acidbase", git = "https://github.com/jurdabos/acidbase?tag=v0.3.2" },
+    { name = "acidbase", git = "https://github.com/jurdabos/acidbase?tag=v0.3.3" },
     { name = "fpdf2", specifier = ">=2.8.7" },
     { name = "pytest", specifier = ">=8.4.2" },
     { name = "pytest-cov", specifier = ">=7.0.0" },
